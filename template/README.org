@@ -1,0 +1,25 @@
+#+TITLE: (#| TMPL_VAR name |#)
+#+AUTHOR: (#| TMPL_VAR author |#)
+
+This is a project to do ... something.
+
+* About The Project
+
+* Getting Started
+
+** Prerequisites
+
+** Installation
+
+* Usage
+
+* License
+
+(#| TMPL_VAR license |#)
+
+See =LICENSE.txt= for more information.
+
+(#| TMPL_IF copyright |#)
+
+(#| TMPL_VAR copyright |#)
+(#| /TMPL_IF |#)
